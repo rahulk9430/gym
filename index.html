@@ -1,0 +1,1050 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="PowerFit Gym — Premium Fitness & Training Center. Transform your body with expert trainers and world-class equipment."
+    />
+    <title>PowerFit Gym | Train Hard. Stay Fit.</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ============================
+       LOADER
+  ============================= -->
+    <div id="loader" class="loader">
+      <div class="loader-content">
+        <div class="loader-logo">POWER<span>FIT</span></div>
+        <div class="loader-bar"><div class="loader-progress"></div></div>
+      </div>
+    </div>
+
+    <!-- ============================
+       NAVBAR
+  ============================= -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#home" class="logo">
+          POWER<span>FIT</span>
+          <em>GYM</em>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#trainers" class="nav-link">Trainers</a></li>
+          <li><a href="#plans" class="nav-link">Plans</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li><a href="#plans" class="btn-nav">Join Now</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- ============================
+       HERO SLIDER
+  ============================= -->
+    <section class="hero" id="home">
+      <div class="hero-slider" id="heroSlider">
+        <!-- Slide 1 -->
+        <div
+          class="slide active"
+          style="
+            background-image: url(&quot;https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1920&q=80&quot;);
+          "
+        >
+          <div class="slide-overlay"></div>
+          <div class="slide-content">
+            <span class="slide-tag animate-up">Welcome to PowerFit Gym</span>
+            <h1 class="animate-up delay-1">
+              Transform<br /><span>Your Body</span>
+            </h1>
+            <p class="animate-up delay-2">
+              Train Hard &nbsp;·&nbsp; Stay Fit &nbsp;·&nbsp; Live Strong
+            </p>
+            <div class="slide-btns animate-up delay-3">
+              <a href="#plans" class="btn btn-primary">Join Now</a>
+              <a href="#about" class="btn btn-outline">Learn More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div
+          class="slide"
+          style="
+            background-image: url(&quot;https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=1920&q=80&quot;);
+          "
+        >
+          <div class="slide-overlay"></div>
+          <div class="slide-content">
+            <span class="slide-tag animate-up">Expert Coaches</span>
+            <h1 class="animate-up delay-1">
+              Unleash<br /><span>Your Power</span>
+            </h1>
+            <p class="animate-up delay-2">Push Beyond Your Limits Every Day</p>
+            <div class="slide-btns animate-up delay-3">
+              <a href="#plans" class="btn btn-primary">Get Started</a>
+              <a href="#trainers" class="btn btn-outline">Meet Trainers</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div
+          class="slide"
+          style="
+            background-image: url(&quot;https://images.unsplash.com/photo-1549060279-7e168fcee0c2?auto=format&fit=crop&w=1920&q=80&quot;);
+          "
+        >
+          <div class="slide-overlay"></div>
+          <div class="slide-content">
+            <span class="slide-tag animate-up">Premium Facility</span>
+            <h1 class="animate-up delay-1">
+              Build Your<br /><span>Legacy</span>
+            </h1>
+            <p class="animate-up delay-2">
+              Strength &nbsp;·&nbsp; Discipline &nbsp;·&nbsp; Results
+            </p>
+            <div class="slide-btns animate-up delay-3">
+              <a href="#plans" class="btn btn-primary">Start Today</a>
+              <a href="#services" class="btn btn-outline">Our Services</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- /hero-slider -->
+
+      <!-- Slider Controls -->
+      <div class="slider-controls">
+        <button class="slider-btn" id="prevSlide" aria-label="Previous slide">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <div class="slider-dots" id="sliderDots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+        <button class="slider-btn" id="nextSlide" aria-label="Next slide">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+
+      <!-- Stats Bar -->
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-count">
+            <span class="stat-num" data-target="1500">0</span>+
+          </div>
+          <p>Happy Members</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-count">
+            <span class="stat-num" data-target="25">0</span>+
+          </div>
+          <p>Expert Trainers</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-count">
+            <span class="stat-num" data-target="50">0</span>+
+          </div>
+          <p>Equipment Units</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-count">
+            <span class="stat-num" data-target="8">0</span>+
+          </div>
+          <p>Years Experience</p>
+        </div>
+      </div>
+    </section>
+    <!-- /hero -->
+
+    <!-- ============================
+       FEATURES
+  ============================= -->
+    <section class="features section-pad" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Why Choose Us</span>
+          <h2>Everything You Need <span>to Succeed</span></h2>
+          <p>
+            World-class facilities and programmes designed to maximise your
+            performance.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card reveal">
+            <div class="feature-icon"><i class="fas fa-dumbbell"></i></div>
+            <h3>Modern Equipment</h3>
+            <p>
+              State-of-the-art machines and free weights for every fitness
+              level.
+            </p>
+            <div class="feature-line"></div>
+          </div>
+
+          <div class="feature-card reveal delay-1">
+            <div class="feature-icon"><i class="fas fa-user-tie"></i></div>
+            <h3>Personal Trainers</h3>
+            <p>
+              Certified expert coaches dedicated to your personal
+              transformation.
+            </p>
+            <div class="feature-line"></div>
+          </div>
+
+          <div class="feature-card reveal delay-2">
+            <div class="feature-icon"><i class="fas fa-apple-alt"></i></div>
+            <h3>Nutrition Plans</h3>
+            <p>
+              Customised diet plans to fuel your workouts and accelerate
+              recovery.
+            </p>
+            <div class="feature-line"></div>
+          </div>
+
+          <div class="feature-card reveal delay-3">
+            <div class="feature-icon"><i class="fas fa-heartbeat"></i></div>
+            <h3>Cardio Zone</h3>
+            <p>
+              Premium treadmills, bikes, rowers, and stair climbers await you.
+            </p>
+            <div class="feature-line"></div>
+          </div>
+
+          <div class="feature-card reveal delay-1">
+            <div class="feature-icon"><i class="fas fa-shower"></i></div>
+            <h3>Premium Locker Rooms</h3>
+            <p>Spacious, clean locker rooms with showers and full amenities.</p>
+            <div class="feature-line"></div>
+          </div>
+
+          <div class="feature-card reveal delay-2">
+            <div class="feature-icon"><i class="fas fa-clock"></i></div>
+            <h3>Open 24 / 7</h3>
+            <p>
+              Train on your own schedule — we're open around the clock, every
+              day.
+            </p>
+            <div class="feature-line"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+       ABOUT
+  ============================= -->
+    <section class="about section-pad" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <!-- Images -->
+          <div class="about-images reveal">
+            <div class="about-img-main">
+              <img
+                src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=800&q=80"
+                alt="PowerFit Gym interior"
+                loading="lazy"
+              />
+            </div>
+            <div class="about-img-secondary">
+              <img
+                src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=500&q=80"
+                alt="Training session"
+                loading="lazy"
+              />
+            </div>
+            <div class="about-badge">
+              <span class="badge-num">8+</span>
+              <span class="badge-text">Years of Excellence</span>
+            </div>
+          </div>
+
+          <!-- Content -->
+          <div class="about-content reveal delay-2">
+            <span class="section-tag">About PowerFit</span>
+            <h2>More Than a Gym —<br /><span>A Lifestyle</span></h2>
+            <p class="about-lead">
+              Fitness is more than lifting weights — it's a mindset, a
+              community, and a commitment to becoming the best version of
+              yourself.
+            </p>
+            <p>
+              Founded in 2016, PowerFit Gym has grown from a small training
+              studio into a premium fitness centre serving over 1,500 members.
+              Our state-of-the-art facility combines cutting-edge equipment with
+              expert coaching to deliver real, measurable results.
+            </p>
+
+            <div class="about-features">
+              <div class="about-feat">
+                <i class="fas fa-check-circle"></i
+                ><span>Certified Professional Trainers</span>
+              </div>
+              <div class="about-feat">
+                <i class="fas fa-check-circle"></i
+                ><span>Personalised Workout Programmes</span>
+              </div>
+              <div class="about-feat">
+                <i class="fas fa-check-circle"></i
+                ><span>Nutrition &amp; Diet Guidance</span>
+              </div>
+              <div class="about-feat">
+                <i class="fas fa-check-circle"></i
+                ><span>Vibrant Community &amp; Group Classes</span>
+              </div>
+            </div>
+
+            <a href="#plans" class="btn btn-primary">Start Your Journey</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+       SERVICES
+  ============================= -->
+    <section class="services section-pad" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">What We Offer</span>
+          <h2>Our <span>Services</span></h2>
+          <p>
+            Comprehensive fitness programmes designed for all goals and
+            experience levels.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card reveal">
+            <div class="service-img">
+              <img
+                src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=600&q=80"
+                alt="Weight Training"
+                loading="lazy"
+              />
+              <div class="service-overlay">
+                <a href="#contact" class="btn btn-primary">Book Now</a>
+              </div>
+            </div>
+            <div class="service-body">
+              <div class="service-icon"><i class="fas fa-dumbbell"></i></div>
+              <h3>Weight Training</h3>
+              <p>
+                Build strength and power with comprehensive programmes tailored
+                to your level.
+              </p>
+            </div>
+          </div>
+
+          <div class="service-card reveal delay-1">
+            <div class="service-img">
+              <img
+                src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&w=600&q=80"
+                alt="Cardio Training"
+                loading="lazy"
+              />
+              <div class="service-overlay">
+                <a href="#contact" class="btn btn-primary">Book Now</a>
+              </div>
+            </div>
+            <div class="service-body">
+              <div class="service-icon"><i class="fas fa-running"></i></div>
+              <h3>Cardio Training</h3>
+              <p>
+                Boost endurance, burn fat, and improve cardiovascular health
+                with guided sessions.
+              </p>
+            </div>
+          </div>
+
+          <div class="service-card reveal delay-2">
+            <div class="service-img">
+              <img
+                src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=600&q=80"
+                alt="Personal Coaching"
+                loading="lazy"
+              />
+              <div class="service-overlay">
+                <a href="#contact" class="btn btn-primary">Book Now</a>
+              </div>
+            </div>
+            <div class="service-body">
+              <div class="service-icon"><i class="fas fa-user-check"></i></div>
+              <h3>Personal Coaching</h3>
+              <p>
+                One-on-one sessions with dedicated coaches who craft programmes
+                for your goals.
+              </p>
+            </div>
+          </div>
+
+          <div class="service-card reveal delay-3">
+            <div class="service-img">
+              <img
+                src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=600&q=80"
+                alt="CrossFit"
+                loading="lazy"
+              />
+              <div class="service-overlay">
+                <a href="#contact" class="btn btn-primary">Book Now</a>
+              </div>
+            </div>
+            <div class="service-body">
+              <div class="service-icon"><i class="fas fa-fire"></i></div>
+              <h3>CrossFit</h3>
+              <p>
+                High-intensity functional movements in a motivating group
+                environment.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+       TRAINERS
+  ============================= -->
+    <section class="trainers section-pad" id="trainers">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Our Team</span>
+          <h2>Meet Our <span>Expert Trainers</span></h2>
+          <p>
+            Certified professionals committed to guiding every step of your
+            fitness journey.
+          </p>
+        </div>
+
+        <div class="trainers-grid">
+          <div class="trainer-card reveal">
+            <div class="trainer-img">
+              <img
+                src="https://images.unsplash.com/photo-1534367610401-9f5ed68180aa?auto=format&fit=crop&w=500&q=80"
+                alt="Marcus Johnson"
+                loading="lazy"
+              />
+              <div class="trainer-social">
+                <a href="#" aria-label="Instagram"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a href="#" aria-label="Twitter"
+                  ><i class="fab fa-twitter"></i
+                ></a>
+                <a href="#" aria-label="LinkedIn"
+                  ><i class="fab fa-linkedin-in"></i
+                ></a>
+              </div>
+            </div>
+            <div class="trainer-info">
+              <h3>Marcus Johnson</h3>
+              <span>Head Strength Coach</span>
+            </div>
+          </div>
+
+          <div class="trainer-card reveal delay-1">
+            <div class="trainer-img">
+              <img
+                src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=500&q=80"
+                alt="Sarah Williams"
+                loading="lazy"
+              />
+              <div class="trainer-social">
+                <a href="#" aria-label="Instagram"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a href="#" aria-label="Twitter"
+                  ><i class="fab fa-twitter"></i
+                ></a>
+                <a href="#" aria-label="LinkedIn"
+                  ><i class="fab fa-linkedin-in"></i
+                ></a>
+              </div>
+            </div>
+            <div class="trainer-info">
+              <h3>Sarah Williams</h3>
+              <span>Cardio &amp; HIIT Specialist</span>
+            </div>
+          </div>
+
+          <div class="trainer-card reveal delay-2">
+            <div class="trainer-img">
+              <img
+                src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=500&q=80"
+                alt="Jake Rivera"
+                loading="lazy"
+              />
+              <div class="trainer-social">
+                <a href="#" aria-label="Instagram"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a href="#" aria-label="Twitter"
+                  ><i class="fab fa-twitter"></i
+                ></a>
+                <a href="#" aria-label="LinkedIn"
+                  ><i class="fab fa-linkedin-in"></i
+                ></a>
+              </div>
+            </div>
+            <div class="trainer-info">
+              <h3>Jake Rivera</h3>
+              <span>CrossFit Instructor</span>
+            </div>
+          </div>
+
+          <div class="trainer-card reveal delay-3">
+            <div class="trainer-img">
+              <img
+                src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=500&q=80"
+                alt="Emma Chen"
+                loading="lazy"
+              />
+              <div class="trainer-social">
+                <a href="#" aria-label="Instagram"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a href="#" aria-label="Twitter"
+                  ><i class="fab fa-twitter"></i
+                ></a>
+                <a href="#" aria-label="LinkedIn"
+                  ><i class="fab fa-linkedin-in"></i
+                ></a>
+              </div>
+            </div>
+            <div class="trainer-info">
+              <h3>Emma Chen</h3>
+              <span>Yoga &amp; Flexibility Coach</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+       MEMBERSHIP PLANS
+  ============================= -->
+    <section class="plans section-pad" id="plans">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Pricing</span>
+          <h2>Choose Your <span>Plan</span></h2>
+          <p>
+            Flexible membership options that fit every budget and lifestyle.
+          </p>
+        </div>
+
+        <div class="plans-grid">
+          <!-- Basic -->
+          <div class="plan-card reveal">
+            <div class="plan-header">
+              <span class="plan-badge">Starter</span>
+              <h3>Basic</h3>
+              <div class="plan-price">
+                <span class="currency">$</span>
+                <span class="amount">29</span>
+                <span class="period">/mo</span>
+              </div>
+            </div>
+            <ul class="plan-features">
+              <li><i class="fas fa-check"></i> Gym Access (6 AM – 10 PM)</li>
+              <li><i class="fas fa-check"></i> Standard Equipment Use</li>
+              <li><i class="fas fa-check"></i> Locker Room Access</li>
+              <li><i class="fas fa-check"></i> 1 Group Class / Week</li>
+              <li class="disabled">
+                <i class="fas fa-times"></i> Personal Training
+              </li>
+              <li class="disabled">
+                <i class="fas fa-times"></i> Nutrition Plan
+              </li>
+              <li class="disabled">
+                <i class="fas fa-times"></i> 24 / 7 Access
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn-outline-dark">Get Started</a>
+          </div>
+
+          <!-- Standard (featured) -->
+          <div class="plan-card featured reveal delay-1">
+            <div class="plan-badge-top">Most Popular</div>
+            <div class="plan-header">
+              <span class="plan-badge">Pro</span>
+              <h3>Standard</h3>
+              <div class="plan-price">
+                <span class="currency">$</span>
+                <span class="amount">59</span>
+                <span class="period">/mo</span>
+              </div>
+            </div>
+            <ul class="plan-features">
+              <li><i class="fas fa-check"></i> 24 / 7 Gym Access</li>
+              <li><i class="fas fa-check"></i> All Equipment Use</li>
+              <li><i class="fas fa-check"></i> Premium Locker Room</li>
+              <li><i class="fas fa-check"></i> Unlimited Group Classes</li>
+              <li><i class="fas fa-check"></i> 2 PT Sessions / Month</li>
+              <li><i class="fas fa-check"></i> Basic Nutrition Plan</li>
+              <li class="disabled">
+                <i class="fas fa-times"></i> Weekly PT Sessions
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Get Started</a>
+          </div>
+
+          <!-- Premium -->
+          <div class="plan-card reveal delay-2">
+            <div class="plan-header">
+              <span class="plan-badge">Elite</span>
+              <h3>Premium</h3>
+              <div class="plan-price">
+                <span class="currency">$</span>
+                <span class="amount">99</span>
+                <span class="period">/mo</span>
+              </div>
+            </div>
+            <ul class="plan-features">
+              <li><i class="fas fa-check"></i> 24 / 7 Gym Access</li>
+              <li><i class="fas fa-check"></i> All Equipment Use</li>
+              <li><i class="fas fa-check"></i> VIP Locker Room</li>
+              <li><i class="fas fa-check"></i> Unlimited Group Classes</li>
+              <li><i class="fas fa-check"></i> Weekly PT Sessions</li>
+              <li><i class="fas fa-check"></i> Custom Nutrition Plan</li>
+              <li><i class="fas fa-check"></i> Recovery &amp; Spa Access</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline-dark">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+       TESTIMONIALS
+  ============================= -->
+    <section class="testimonials section-pad" id="testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Reviews</span>
+          <h2>What Our <span>Members Say</span></h2>
+          <p>
+            Real stories from real people who transformed their lives at
+            PowerFit.
+          </p>
+        </div>
+
+        <div class="testimonials-slider reveal">
+          <div class="testimonials-track" id="testimonialsTrack">
+            <div class="testimonial-slide">
+              <div class="testi-card">
+                <div class="testi-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i
+                  ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                  ><i class="fas fa-star"></i>
+                </div>
+                <p>
+                  "PowerFit completely changed my life. In just 6 months I lost
+                  30 pounds and gained confidence I never thought I'd have. The
+                  trainers are absolutely incredible!"
+                </p>
+                <div class="testi-author">
+                  <img
+                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80"
+                    alt="Alex Turner"
+                    loading="lazy"
+                  />
+                  <div>
+                    <strong>Alex Turner</strong>
+                    <span>Member for 2 years</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-slide">
+              <div class="testi-card">
+                <div class="testi-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i
+                  ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                  ><i class="fas fa-star"></i>
+                </div>
+                <p>
+                  "Best gym I've ever been to. Equipment is top-notch, always
+                  clean, and the atmosphere is incredibly motivating. Absolutely
+                  worth every penny!"
+                </p>
+                <div class="testi-author">
+                  <img
+                    src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=100&q=80"
+                    alt="Jessica Park"
+                    loading="lazy"
+                  />
+                  <div>
+                    <strong>Jessica Park</strong>
+                    <span>Member for 1 year</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-slide">
+              <div class="testi-card">
+                <div class="testi-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i
+                  ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                  ><i class="fas fa-star-half-alt"></i>
+                </div>
+                <p>
+                  "Marcus is the best trainer I've ever worked with. He pushed
+                  me past my limits and helped me prep for my first competition.
+                  PowerFit is a second home."
+                </p>
+                <div class="testi-author">
+                  <img
+                    src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80"
+                    alt="David Kim"
+                    loading="lazy"
+                  />
+                  <div>
+                    <strong>David Kim</strong>
+                    <span>Member for 3 years</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-slide">
+              <div class="testi-card">
+                <div class="testi-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i
+                  ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                  ><i class="fas fa-star"></i>
+                </div>
+                <p>
+                  "I started as a complete beginner and now I'm running 5Ks and
+                  lifting weights I never imagined. The community here is so
+                  supportive and welcoming."
+                </p>
+                <div class="testi-author">
+                  <img
+                    src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=100&q=80"
+                    alt="Mia Santos"
+                    loading="lazy"
+                  />
+                  <div>
+                    <strong>Mia Santos</strong>
+                    <span>Member for 18 months</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- /testimonials-track -->
+
+          <div class="testi-nav">
+            <button
+              class="testi-btn"
+              id="testiPrev"
+              aria-label="Previous testimonial"
+            >
+              <i class="fas fa-arrow-left"></i>
+            </button>
+            <div class="testi-dots" id="testiDots">
+              <span class="dot active"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+            <button
+              class="testi-btn"
+              id="testiNext"
+              aria-label="Next testimonial"
+            >
+              <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+        <!-- /testimonials-slider -->
+      </div>
+    </section>
+
+    <!-- ============================
+       CONTACT
+  ============================= -->
+    <section class="contact section-pad" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Get in Touch</span>
+          <h2>Contact <span>Us</span></h2>
+          <p>
+            Have questions? We'd love to hear from you — send us a message and
+            we'll respond shortly.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Info -->
+          <div class="contact-info reveal">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div>
+                <h4>Our Location</h4>
+                <p>123 Fitness Avenue, Downtown<br />New York, NY 10001</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+              <div>
+                <h4>Phone Number</h4>
+                <p>+1 (555) 123-4567<br />+1 (555) 987-6543</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <h4>Email Address</h4>
+                <p>info@powerfitgym.com<br />support@powerfitgym.com</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <h4>Working Hours</h4>
+                <p>
+                  Mon – Fri: 5:00 AM – 11:00 PM<br />Sat – Sun: 6:00 AM – 10:00
+                  PM
+                </p>
+              </div>
+            </div>
+
+            <!-- Map placeholder -->
+            <div class="map-placeholder">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2412134522995!2d-73.98570568459418!3d40.74844057932789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1620000000000!5m2!1sen!2sus"
+                width="100%"
+                height="220"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                title="PowerFit Gym Location — New York"
+              >
+              </iframe>
+            </div>
+          </div>
+          <!-- /contact-info -->
+
+          <!-- Form -->
+          <div class="contact-form reveal delay-2">
+            <form id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Full Name <span class="req">*</span></label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="John Doe"
+                    required
+                    autocomplete="name"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="email"
+                    >Email Address <span class="req">*</span></label
+                  >
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="john@example.com"
+                    required
+                    autocomplete="email"
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phone">Phone Number</label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="+1 (555) 000-0000"
+                    autocomplete="tel"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="subject">Topic</label>
+                  <select id="subject" name="subject">
+                    <option value="">Select a topic</option>
+                    <option value="membership">Membership Inquiry</option>
+                    <option value="training">Personal Training</option>
+                    <option value="nutrition">Nutrition Plan</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message <span class="req">*</span></label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="Tell us how we can help you…"
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                <span>Send Message</span>
+                <i class="fas fa-paper-plane"></i>
+              </button>
+
+              <div
+                id="formSuccess"
+                class="form-success"
+                role="alert"
+                aria-live="polite"
+              ></div>
+            </form>
+          </div>
+          <!-- /contact-form -->
+        </div>
+        <!-- /contact-grid -->
+      </div>
+    </section>
+
+    <!-- ============================
+       FOOTER
+  ============================= -->
+    <footer class="footer">
+      <div class="footer-top">
+        <div class="container">
+          <div class="footer-grid">
+            <div class="footer-brand">
+              <a href="#home" class="logo logo-white"
+                >POWER<span>FIT</span><em>GYM</em></a
+              >
+              <p>
+                Transform your body. Transform your life. Join thousands of
+                members who chose PowerFit as their fitness home.
+              </p>
+              <div class="footer-social">
+                <a href="#" aria-label="Facebook"
+                  ><i class="fab fa-facebook-f"></i
+                ></a>
+                <a href="#" aria-label="Instagram"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a href="#" aria-label="Twitter / X"
+                  ><i class="fab fa-twitter"></i
+                ></a>
+                <a href="#" aria-label="YouTube"
+                  ><i class="fab fa-youtube"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="footer-links">
+              <h4>Quick Links</h4>
+              <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#trainers">Trainers</a></li>
+                <li><a href="#plans">Membership</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-links">
+              <h4>Our Services</h4>
+              <ul>
+                <li><a href="#services">Weight Training</a></li>
+                <li><a href="#services">Cardio Training</a></li>
+                <li><a href="#services">Personal Coaching</a></li>
+                <li><a href="#services">CrossFit Classes</a></li>
+                <li><a href="#services">Nutrition Plans</a></li>
+                <li><a href="#services">Group Classes</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-contact-block">
+              <h4>Contact Info</h4>
+              <div class="footer-contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>123 Fitness Avenue,<br />New York, NY 10001</span>
+              </div>
+              <div class="footer-contact-item">
+                <i class="fas fa-phone-alt"></i>
+                <span>+1 (555) 123-4567</span>
+              </div>
+              <div class="footer-contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>info@powerfitgym.com</span>
+              </div>
+              <div class="footer-contact-item">
+                <i class="fas fa-clock"></i>
+                <span>Mon – Sun: 5 AM – 11 PM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container">
+          <p>
+            &copy; 2026 PowerFit Gym. All rights reserved. Crafted with
+            <i class="fas fa-heart"></i> for fitness lovers.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
